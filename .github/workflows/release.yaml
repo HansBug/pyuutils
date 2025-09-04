@@ -154,7 +154,7 @@ jobs:
         run: |
           ls -al ./dist
       - name: Publish distribution 📦 to real PyPI
-        uses: pypa/gh-action-pypi-publish@v1.8.10
+        uses: pypa/gh-action-pypi-publish@v1.13.0
         with:
           password: ${{ secrets.PYPI_PASSWORD }}
       - name: Upload binaries to release
